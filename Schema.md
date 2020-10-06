@@ -41,3 +41,13 @@
 - `channel_id` references `channels`
 - index on `[:user_id, :channel_id]`
 
+## `clips`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| name        | string    | not null                       |
+| author_id   | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
