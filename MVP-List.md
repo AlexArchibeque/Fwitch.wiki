@@ -1,11 +1,23 @@
 # MVP List for Fwitch
 
-My 4 MVP features for this clone would be
+## **1. A Profile/Streaming page including Login/Guest Demo Login (3 Days)**
 
-**1. A Profile/Streaming page to set up your own streaming page (May include a banner, profile picture, clock, what game/action you are doing etc.)**
+* Set up profile page for personal stream (1-2 Days)
+* Ability to set categories for searching
 
-**2. A list of saved or featured streams(probably videos) to the left of your window for easy navigation that updates the status/viewer count in real time.**
+## **2. Sidebar of followed Streams ** (2 Days)
+* Shows category of Stream
+* Miniature profile pictures/Favicons
+* Viewer count and or Views count
 
-**3. A Search bar which you can navigate to search by Categories or a streamers persona/name/link instead.**
+## **3. A Search bar ** (3 Days)
+* Search by Category or Name
+* Updates in real time asynchronously
 
-**4. A clip area, specific to each stream page that holds clips/videos/funny moments etc.. from each individual streamer.**
+## **4. A clip area ** (2 Days)
+* Specific to each stream
+* Loads videos from AWS/Cloud service
+
+### Bonus
+* Profile extras (Picture upload, Description, Widgets(Scheduler, clock, timezone etc..)
+* More to be added
