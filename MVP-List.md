@@ -30,9 +30,12 @@ This is a clone for the website www.twitch.tv showing the basic functionality of
 ## 7. Clips (2 Days)
 * Specific to each stream
 * Loads videos from AWS/Cloud service
+* Used to show important moments from a users stream.
 
 ## 8. ChatBox (2 Days)
 * Specific/updates between each streamers page
+* Able to talk to a different user using the site at the same time
+* Shows your username, channel, and text.
 
 ## 9. Categories (1 Day)
 * List of gaming Categories showing relevant streamers/clips
