@@ -5,16 +5,16 @@
 * Set up profile page for personal stream (1-2 Days)
 * Ability to set categories for searching
 
-## **2. Sidebar of followed Streams ** (2 Days)
+## 2. Sidebar of followed Streams  (2 Days)
 * Shows category of Stream
 * Miniature profile pictures/Favicons
 * Viewer count and or Views count
 
-## **3. A Search bar ** (3 Days)
+## 3. A Search bar  (3 Days)
 * Search by Category or Name
 * Updates in real time asynchronously
 
-## **4. A clip area ** (2 Days)
+## 4. A clip area  (2 Days)
 * Specific to each stream
 * Loads videos from AWS/Cloud service
 
