@@ -13,8 +13,8 @@ This is a clone for the website www.twitch.tv showing the basic functionality of
 * Guest Login for easy demoing
 
 ## 4. Sidebar of followed Streams  (2 Days)
-* Shows category of Stream
-* Miniature profile pictures/Favicons
+* Shows categories of Streams a User Follows
+* Miniature profile pictures/Favicons 
 * Viewer count and or Views count
 
 ## 5. Users stream View (1 Day)
