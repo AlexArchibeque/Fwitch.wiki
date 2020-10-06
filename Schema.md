@@ -41,7 +41,7 @@
 - `channel_id` references `channels`
 - index on `[:user_id, :channel_id]`
 
-## `clips`
+## `videos`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
