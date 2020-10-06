@@ -26,3 +26,18 @@
 
 - index on `name, unique:true`
 - `creator_id` references `users`
+
+## `follows`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| channel_id  | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+- `user_id` references `users`
+- `channel_id` references `channels`
+- index on `[:user_id, :channel_id]`
+
