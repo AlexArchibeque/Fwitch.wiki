@@ -21,6 +21,9 @@
 ## 5. ChatBox (2 Days)
 * Specific/updates between each streamers page
 
+## 6. FriendsList (2 Days)
+*ability to private message
+
 ### Bonus
 * Profile extras (Picture upload, Description, Widgets(Scheduler, clock, timezone etc..)
 * Emoticons for Chat
