@@ -17,18 +17,28 @@ This is a clone for the website www.twitch.tv showing the basic functionality of
 * Miniature profile pictures/Favicons
 * Viewer count and or Views count
 
-## 5. A Search bar  (3 Days)
-* Search by Category or Name
+## 5. Profile page/Own stream view (1 Day)
+* Sets up a profile page for an individual streamer
+* This is searchable by the streamers username
+* This is the stream view that is both seen by users and the owner of the Channel
+
+## 6. Main Search Bar  (3 Days)
+* Search by Category or Name leading you to a users profile page
+* Leads to a users Profile Page or Category selector
 * Updates in real time asynchronously
 
-## 6. A clip area  (2 Days)
+## 7. Clips (2 Days)
 * Specific to each stream
 * Loads videos from AWS/Cloud service
 
-## 7. ChatBox (2 Days)
+## 8. ChatBox (2 Days)
 * Specific/updates between each streamers page
 
-## 8. Friends List (2 Days, Bonus)
+## 9. Categories (1 Day)
+* List of gaming Categories showing relevant streamers/clips
+* Searchable and able to list the users streaming page by it
+
+## 10. Friends List (2 Days, Bonus)
 * ability to private message
 
 ### Bonus
