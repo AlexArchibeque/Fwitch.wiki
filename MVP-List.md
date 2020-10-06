@@ -1,6 +1,6 @@
 # MVP List for Fwitch
 
-## **1. A Profile/Streaming page including Login/Guest Demo Login (3 Days)**
+## 1. A Profile/Streaming page including Login/Guest Demo Login (3 Days)
 
 * Set up profile page for personal stream (1-2 Days)
 * Ability to set categories for searching
