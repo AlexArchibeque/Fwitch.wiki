@@ -18,6 +18,10 @@
 * Specific to each stream
 * Loads videos from AWS/Cloud service
 
+## 5. ChatBox (2 Days)
+* Specific/updates between each streamers page
+
 ### Bonus
 * Profile extras (Picture upload, Description, Widgets(Scheduler, clock, timezone etc..)
-* More to be added
+* Emoticons for Chat
+* 
