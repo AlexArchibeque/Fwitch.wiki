@@ -1,6 +1,6 @@
 ## `users`
 
-| column name       | data type | details                   |
+| `column name`     |`data type`| `details`                 |
 | :---------------- | :-------: | :------------------------ |
 | `id`              |  integer  | not null, primary key     |
 | `username`        |  string   | not null, indexed, unique |
@@ -29,7 +29,7 @@
 
 ## `follows`
 
-| column name | data type | details                        |
+| `column name` | `data type` | `details`                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
@@ -43,7 +43,7 @@
 
 ## `videos`
 
-| column name | data type | details                        |
+| `column name` | `data type` | `details`                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | name        | string    | not null                       |
