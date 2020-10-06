@@ -7,7 +7,7 @@ This is a clone for the website www.twitch.tv showing the basic functionality of
 ## 2. Readme
 * Shows a clear description of my project
 
-## 3. Auth Login functionality with a Guest Demo Login (3 Days)
+## 3. Auth Login functionality with a Guest Demo Login (2 Days)
 * Sets up Auth chain for each individual user
 * Ability to create/persist information for individual users
 * Guest Login for easy demoing
