@@ -17,10 +17,10 @@ This is a clone for the website www.twitch.tv showing the basic functionality of
 * Miniature profile pictures/Favicons
 * Viewer count and or Views count
 
-## 5. Profile page/Own stream view (1 Day)
-* Sets up a profile page for an individual streamer
-* This is searchable by the streamers username
-* This is the stream view that is both seen by users and the owner of the Channel
+## 5. Users stream View (1 Day)
+* Stream View including a Title, Category, Chatroom and stream
+* Holds the most editable content
+* Front page of a users stream
 
 ## 6. Main Search Bar  (3 Days)
 * Search by Category or Name leading you to a users profile page
@@ -45,5 +45,6 @@ This is a clone for the website www.twitch.tv showing the basic functionality of
 * ability to private message
 
 ### Bonus
+* Profile page
 * Profile extras (Picture upload, Description, Widgets(Scheduler, clock, timezone etc..)
 * Emoticons for Chat
