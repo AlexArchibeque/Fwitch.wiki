@@ -41,8 +41,10 @@ This is a clone for the website www.twitch.tv showing the basic functionality of
 * List of gaming Categories showing relevant streamers/clips
 * Searchable and able to list the users streaming page by it
 
+
 ## 10. Friends List (2 Days, Bonus)
-* ability to private message
+* Ability to private message other Users
+* Stores chatlog based on date of messages
 
 ### Bonus
 * Profile page
