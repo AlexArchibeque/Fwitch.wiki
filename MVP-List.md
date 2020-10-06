@@ -7,8 +7,8 @@ This is a clone for the website www.twitch.tv showing the basic functionality of
 ## 2. Readme
 * Shows a clear description of my project
 
-## 3. A Profile/Streaming page including Login/Guest Demo Login (3 Days)
-
+## 3. A Profile/Streaming page linking to a users Login with a Guest Demo Login (3 Days)
+* Sets up Auth chain for each individual user
 * Set up profile page for personal stream (1-2 Days)
 * Ability to set categories for searching
 
