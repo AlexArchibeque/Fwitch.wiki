@@ -4,7 +4,7 @@ This is a clone for the website www.twitch.tv showing the basic functionality of
 
 ## 1. Hosting to Heroku
 
-## 2. Readme
+## 2. Readme ( 0.5 days )
 * Shows a clear description of my project
 
 ## 3. Auth Login functionality with a Guest Demo Login (2 Days)
