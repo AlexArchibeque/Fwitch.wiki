@@ -1,5 +1,7 @@
 # MVP List for Fwitch
 
+This is a clone for the website www.twitch.tv showing the basic functionality of the website.
+
 ## 1. Hosting to Heroku
 
 ## 2. Readme
