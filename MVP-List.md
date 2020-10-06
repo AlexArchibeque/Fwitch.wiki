@@ -24,4 +24,3 @@
 ### Bonus
 * Profile extras (Picture upload, Description, Widgets(Scheduler, clock, timezone etc..)
 * Emoticons for Chat
-* 
