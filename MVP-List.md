@@ -28,7 +28,7 @@ This is a clone for the website www.twitch.tv showing the basic functionality of
 ## 7. ChatBox (2 Days)
 * Specific/updates between each streamers page
 
-## 8. FriendsList (2 Days, Bonus)
+## 8. Friends List (2 Days, Bonus)
 * ability to private message
 
 ### Bonus
