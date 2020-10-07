@@ -9,7 +9,7 @@
         },
     follows: {
         25: {
-                channel_id:25
+                channel_id:25,
                 creator_id: 16,
             },
         13: {
@@ -23,13 +23,13 @@
         },
     videos: {
         1: {
-            video_id: 1
+            video_id: 1,
             name: 'Box Jumping Fail',
             video_url: '.../aws/video_box',
             author_id: 1
             },
         2: {
-            video_id: 2
+            video_id: 2,
             name: 'Doing things Nicely',
             video_url: '.../aws/suprise_cat',
             author_id: 1
@@ -37,12 +37,12 @@
         },
     privateChats: {
         1: {
-            private_chat_id: 1
+            private_chat_id: 1,
             user_id: 14,
             messages: [1,3,5,18]
             },
         2: {
-            private_chat_id: 2
+            private_chat_id: 2,
             user_id: 3,
             messages: [14,17,18]    
         }
