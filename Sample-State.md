@@ -30,7 +30,7 @@
             },
         2: {
             video_id: 2
-            name: 'Doing things Nice',
+            name: 'Doing things Nicely',
             video_url: '.../aws/suprise_cat',
             author_id: 1
             }
