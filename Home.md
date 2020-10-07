@@ -7,6 +7,6 @@ Welcome to the Fwitch wiki!
   * [MVP List](https://github.com/AlexArchibeque/Fwitch/wiki/MVP-List)
   * [Schema](https://github.com/AlexArchibeque/Fwitch/wiki/Schema)
   * [Sample State](https://github.com/AlexArchibeque/Fwitch/wiki/Sample-State)
-  * [Frontend Routes and Components]()
+  * [Frontend Routes and Components](https://github.com/AlexArchibeque/Fwitch/wiki/Frontend-Routes-and-Components)
   * [Backend Routes]()
  
