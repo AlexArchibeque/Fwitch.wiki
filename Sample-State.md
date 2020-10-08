@@ -3,33 +3,36 @@
   entities: {
     users: {
         1: {
-                id: 1,
-                username: 'wonkman'
+             id: 1,
+             username: 'wonkman'
             }
         },
     follows: {
-        25: {
-                channelId:25,
-                creatorId: 16,
+        1: {
+             id: 1,
+             channelId: 25,
+             creatorId: 16,
             },
-        13: {
-                channelId: 13,
-                creatorId: 14,
+        2: {
+             id: 2,
+             channelId: 13,
+             creatorId: 14,
             },
-        125: {
-                channelId: 125,
-                creatorId: 25,
+        3: {
+             id: 3,
+             channelId: 125,
+             creatorId: 25,
             }
         },
     videos: {
         1: {
-            videoId: 1,
+            id: 1,
             name: 'Box Jumping Fail',
             videoUrl: '.../aws/video_box',
             authorId: 1
             },
         2: {
-            videoId: 2,
+            id: 2,
             name: 'Doing things Nicely',
             videoUrl: '.../aws/suprise_cat',
             authorId: 1
@@ -49,13 +52,13 @@
         },
     messages: {
         1: {
-            messageId: 1,
+            id: 1,
             userId: 14,
             receivedMessages: [1,3,5,10],
             sentMessages: [2,4,7,8,9]
             },
         2: {
-            messageId: 2,
+            id: 2,
             userId: 3,
             receivedMessages: [1,3,5,10],
             sentMessages: [2,4,7,8,9]    
