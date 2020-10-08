@@ -1,1 +1,7 @@
-Filling in soon. TM
+# Backend Routes
+
+## HTML
+
+* GET / StaticPagesController#root
+
+## API Endpoints
