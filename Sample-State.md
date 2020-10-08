@@ -35,6 +35,18 @@
             authorId: 1
             }
         },
+     channels: {
+        1: { 
+            id: 1,
+            name:'Imyt',
+            image_url: 'www.images.com/lASDF123ZX'
+            },
+        2: {
+            id: 13,
+            name: 'SmCharles',
+            image_url: 'www.images.com/l44522LAKSDF:::Z'
+            }
+        },
     messages: {
         1: {
             messageId: 1,
