@@ -54,3 +54,16 @@
 - `author_id` references `users`
 - index on `author_id`
 
+## `messages`
+| `column name`         | `data type` | `details`                        |
+|---------------------|-----------|--------------------------------|
+| id                  | integer   | not null, primary key          |
+| message             | text      | not null                       |
+| sent_chatter_id     | integer   | not null, indexed, foreign key |
+| received_chatter_id | integer   | not null, indexed, foreign key |
+| created_at          | datetime  | not null                       |
+| updated_at          | datetime  | not null                       |
+
+- `sent_chatter_id` references `users`
+- `received_chatter_id` references `users`
+
