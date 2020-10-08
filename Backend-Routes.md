@@ -24,6 +24,8 @@
 ### Messages
 * GET /api/messages/:user_id - Receive messages sent to user or from user
 * POST /api/messages/ - Add message with a different user
+* DELETE /api/messages/ - Delete message sent to a user
+* PATCH /api/messages/:id - Edit a message
 
 ### Videos
 * GET /api/videos/:user_id/:video_id - returns specific video from a user
