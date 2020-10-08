@@ -1,3 +1,6 @@
+
+## Routes:
+
 * /
   * Frontpage
 * /login
@@ -8,5 +11,10 @@
 
 * /:userName/videos
  
-* /:userName/videos/videosId
+* /:userName/videos/:videosId
   * VideoContainer
+* /directory
+
+* /directory/:category
+
+
