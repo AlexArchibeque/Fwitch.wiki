@@ -1,5 +1,5 @@
 
-## Routes:
+## Frontend Routes:
 
 * /
   * Frontpage
