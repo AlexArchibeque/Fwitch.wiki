@@ -1,21 +1,21 @@
 
 ## Frontend Routes:
 
-* /
+* `/`
   * Frontpage
-* /login
+* `/login`
   * SessionForm
-* /signup
+* `/signup`
   * SessionForm
-* /:userName
+* `/:userName`
   * ChannelContainer
-* /:userName/videos
+* `/:userName/videos`
   * VideoDirectory
-* /:userName/videos/:videosId
+* `/:userName/videos/:videosId`
   * VideoContainer
-* /directory
+* `/directory`
 
-* /directory/:category
+* `/directory/:category`
 
-* /settings/profile
+* `/settings/profile`
   * ProfileContainer
