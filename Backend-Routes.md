@@ -15,8 +15,14 @@
 * DELETE /api/session - log out
 
 ### Channels
+* GET /api/channels - retrieve list of channels
+
 
 ### Follows
+* GET /api/follows/:user_id - Receive list of channels followed
+
+### Messages
+* GET /api/messages/:user_id - Receive messages sent to user or from user
 
 ### Videos
 * GET /api/videos/:user_id/:video_id - returns specific video from a user
