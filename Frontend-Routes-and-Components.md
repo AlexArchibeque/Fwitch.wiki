@@ -1,3 +1,12 @@
-* lets
-  * test 
-  * this
+* /
+  * Frontpage
+* /login
+  * SessionForm
+* /signup
+  * SessionForm
+* /:userName
+
+* /:userName/videos
+ 
+* /:userName/videos/videosId
+  * VideoContainer
