@@ -4,12 +4,12 @@
 
 * GET / StaticPagesController#root
 
-# API Endpoints
+## API Endpoints
 
-## Users
+### Users
 
-## Channels
+### Channels
 
-## Follows
+### Follows
 
-## Videos
+### Videos
