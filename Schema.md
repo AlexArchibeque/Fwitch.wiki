@@ -20,6 +20,7 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | name        | string    | not null, indexed, unique      |
+| image_url   | string    |                                |
 | creator_id  | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
