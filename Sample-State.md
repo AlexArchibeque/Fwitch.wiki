@@ -35,7 +35,7 @@
             authorId: 1
             }
         },
-     channels: {
+    channels: {
         1: { 
             id: 1,
             name:'Imyt',
