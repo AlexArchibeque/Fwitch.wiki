@@ -35,14 +35,14 @@
             author_id: 1
             }
         },
-    privateChats: {
+    messages: {
         1: {
-            private_chat_id: 1,
+            message_id: 1,
             user_id: 14,
             messages: [1,3,5,18]
             },
         2: {
-            private_chat_id: 2,
+            message_id: 2,
             user_id: 3,
             messages: [14,17,18]    
         }
