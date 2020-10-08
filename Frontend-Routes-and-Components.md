@@ -1,3 +1,3 @@
 * lets
-* * test 
-* * this
+ * test 
+ * this
