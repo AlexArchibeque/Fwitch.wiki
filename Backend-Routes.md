@@ -4,7 +4,7 @@
 
 * GET / StaticPagesController#root
 
-## API Endpoints
+# API Endpoints
 
 ## Users
 
