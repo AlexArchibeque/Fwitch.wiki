@@ -3,7 +3,7 @@
 
 * `/`
   * Frontpage
-* `/login`
+* /`login`
   * SessionForm
 * `/signup`
   * SessionForm
