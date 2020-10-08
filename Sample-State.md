@@ -9,50 +9,53 @@
         },
     follows: {
         25: {
-                channel_id:25,
-                creator_id: 16,
+                channelId:25,
+                creatorId: 16,
             },
         13: {
-                channel_id: 13,
-                creator_id: 14,
+                channelId: 13,
+                creatorId: 14,
             },
         125: {
-                channel_id: 125,
-                creator_id: 25,
+                channelId: 125,
+                creatorId: 25,
             }
         },
     videos: {
         1: {
-            video_id: 1,
+            videoId: 1,
             name: 'Box Jumping Fail',
-            video_url: '.../aws/video_box',
-            author_id: 1
+            videoUrl: '.../aws/video_box',
+            authorId: 1
             },
         2: {
-            video_id: 2,
+            videoId: 2,
             name: 'Doing things Nicely',
-            video_url: '.../aws/suprise_cat',
-            author_id: 1
+            videoUrl: '.../aws/suprise_cat',
+            authorId: 1
             }
         },
     messages: {
         1: {
-            message_id: 1,
-            user_id: 14,
-            messages: [1,3,5,18]
+            messageId: 1,
+            userId: 14,
+            receivedMessages: [1,3,5,10],
+            sentMessages: [2,4,7,8,9]
             },
         2: {
-            message_id: 2,
-            user_id: 3,
-            messages: [14,17,18]    
+            messageId: 2,
+            userId: 3,
+            receivedMessages: [1,3,5,10],
+            sentMessages: [2,4,7,8,9]    
         }
   },
   ui: {
-    dark_mode: true
+    darkMode: true
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    videos: ['Trouble fetching video']
+    videos: ['Trouble fetching video'],
+    channels: ['Channel does not exist!']
   },
   session: { currentUserId: 1 }
 }
